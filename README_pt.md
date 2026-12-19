@@ -2,7 +2,7 @@
 
 Interface **HTML + Tailwind CSS + HTMX** (+ JS vanilla mínimo) para a API de Carros.
 
-- **UI online (GitHub Pages):** [https://hipolitorodrigues.github.io/Golang_d1_API_08-UI/](https://hipolitorodrigues.github.io/Golang_d1_API_08-UI/)
+- **UI online (GitHub Pages):** [https://hipolitorodrigues.github.io/Golang_API_08_UI_X-API-Key/](https://hipolitorodrigues.github.io/Golang_API_08_UI_X-API-Key/)
 - **API (Render):** [https://golang-d1-api-08.onrender.com/docs](https://golang-d1-api-08.onrender.com/docs)
 - **Chave de demonstração (escrita):** `123`
 
