@@ -2,8 +2,8 @@
 
 **HTML + Tailwind CSS + HTMX** interface (+ minimal vanilla JS) for the Cars API.
 
-- **Live UI (GitHub Pages):** [https://hipolitorodrigues.github.io/Golang_API_08_UI_X-API-Key/](https://hipolitorodrigues.github.io/Golang_API_08_UI_X-API-Key/)
-- **API (Render):** [https://golang-d1-api-08.onrender.com/docs](https://golang-d1-api-08.onrender.com/docs)
+- **UI live demo (GitHub Pages):** [https://hipolitorodrigues.github.io/Golang_API_08_UI_X-API-Key/](https://hipolitorodrigues.github.io/Golang_API_08_UI_X-API-Key/)
+- **DOCS live demo (Render):** [https://golang-d1-api-08.onrender.com/docs](https://golang-d1-api-08.onrender.com/docs)
 - **Demo write key:** `123`
 
 This UI talks to the Render API above. It is a convenience front end and may **not** expose every method available in the API. For the full API surface, use the Swagger docs at `https://golang-d1-api-08.onrender.com/docs` or a client such as Postman.
